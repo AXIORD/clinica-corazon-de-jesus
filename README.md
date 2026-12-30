@@ -4,6 +4,12 @@ Prototipo frontend navegable y de alta fidelidad para la **Clínica Corazón de 
 
 > Todos los datos, indicadores, correos y documentos son de demostración. El prototipo no representa información clínica real ni cuenta con backend.
 
+## Enlaces
+
+- **App en producción:** https://clinica-corazon-de-jesus.vercel.app/
+- **Landing pública:** https://clinica-corazon-de-jesus.vercel.app/landing
+- **Repositorio:** https://github.com/AXIORD/clinica-corazon-de-jesus
+
 ## Cómo ejecutar
 
 ```bash
