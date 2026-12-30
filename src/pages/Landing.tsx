@@ -114,8 +114,7 @@ export function Landing() {
         />
         <div className="landing-glass-strong mx-auto flex max-w-md items-center gap-1.5 rounded-full p-1.5 shadow-[0_24px_50px_-22px_rgba(8,42,77,0.6)]">
           <a href={CLINIC.centralHref} className="landing-dock-btn">
-            <span className="landing-pulse text-[#c00000]" aria-hidden="true" />
-            Emergencia
+            <span className="font-semibold text-[#b00000]">Emergencia</span>
           </a>
           <Link
             to="/agenda?nueva=1"

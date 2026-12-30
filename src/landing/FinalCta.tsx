@@ -4,10 +4,10 @@ import { CLINIC } from './data'
 
 export function FinalCta() {
   return (
-    <section aria-labelledby="landing-cta-title" className="relative pb-14 pt-2 sm:pb-16 lg:pb-20">
+    <section aria-labelledby="landing-cta-title" className="relative pb-12 pt-2 sm:pb-16 lg:pb-20">
       <div className="landing-container">
         <div
-          className="landing-reveal landing-on-dark landing-cta relative overflow-hidden rounded-[34px] px-6 py-12 text-white shadow-float sm:rounded-[42px] sm:px-10 sm:py-16 lg:px-16 lg:py-20"
+          className="landing-reveal landing-on-dark landing-cta relative overflow-hidden rounded-[28px] px-5 py-10 text-white shadow-float sm:rounded-[42px] sm:px-10 sm:py-16 lg:px-16 lg:py-20"
           data-reveal
         >
           <div className="landing-cta-glow pointer-events-none absolute inset-0" aria-hidden="true" />
@@ -37,21 +37,21 @@ export function FinalCta() {
             />
           </svg>
 
-          <div className="relative grid gap-9 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:gap-12">
+          <div className="relative grid gap-7 sm:gap-9 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:gap-12">
             <div>
-              <p className="flex items-center gap-2.5 text-[10.5px] font-bold uppercase tracking-[0.2em] text-coral-300">
-                <span className="landing-pulse text-[#ff8a8a]" aria-hidden="true" />
+              <p className="flex items-center gap-2.5 text-[10px] font-bold uppercase tracking-[0.2em] text-coral-300 sm:text-[10.5px]">
+                <span className="h-px w-6 bg-coral-300/70" aria-hidden="true" />
                 Agenda tu cita
               </p>
               <h2
                 id="landing-cta-title"
-                className="mt-4 text-balance font-display text-[clamp(2.25rem,4vw,3.5rem)] font-bold leading-[0.96] tracking-[-0.05em] text-white"
+                className="mt-3.5 text-balance font-display text-[clamp(2.05rem,4vw,3.5rem)] font-bold leading-[0.96] tracking-[-0.05em] text-white sm:mt-4"
               >
                 Cuidar de ti
                 <br />
                 empieza con una cita.
               </h2>
-              <p className="mt-5 max-w-[52ch] text-[14.5px] leading-[1.72] text-brand-100/72">
+              <p className="mt-4 max-w-[52ch] text-[14px] leading-[1.65] text-brand-100/72 sm:mt-5 sm:text-[14.5px] sm:leading-[1.72]">
                 Reserva en línea cuando te acomode o llámanos si prefieres que te ayudemos. Te
                 esperamos en San Vicente de Cañete.
               </p>

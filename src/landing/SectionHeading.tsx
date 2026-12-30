@@ -8,6 +8,8 @@ type SectionHeadingProps = {
   description?: ReactNode
   align?: 'left' | 'center'
   tone?: 'light' | 'dark'
+  /** En móvil ocultamos la entradilla para acortar el recorrido vertical. */
+  hideDescriptionOnMobile?: boolean
   className?: string
 }
 
@@ -18,6 +20,7 @@ export function SectionHeading({
   description,
   align = 'left',
   tone = 'light',
+  hideDescriptionOnMobile = false,
   className,
 }: SectionHeadingProps) {
   const centered = align === 'center'
@@ -28,7 +31,7 @@ export function SectionHeading({
       {eyebrow && (
         <p
           className={cn(
-            'inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.2em]',
+            'inline-flex items-center gap-2.5 text-[10.5px] font-bold uppercase tracking-[0.2em] sm:text-[11px]',
             dark ? 'text-coral-300' : 'text-brand-600',
           )}
         >
@@ -39,7 +42,7 @@ export function SectionHeading({
       <h2
         id={titleId}
         className={cn(
-          'mt-5 text-balance font-display text-[clamp(2.1rem,4.5vw,3.7rem)] font-bold leading-[0.98] tracking-[-0.045em]',
+          'mt-4 text-balance font-display text-[clamp(1.9rem,4.5vw,3.7rem)] font-bold leading-[0.98] tracking-[-0.045em] sm:mt-5',
           dark ? 'text-white' : 'text-brand-950',
         )}
       >
@@ -49,6 +52,7 @@ export function SectionHeading({
         <p
           className={cn(
             'mt-5 text-[15.5px] leading-[1.72] sm:text-[16.5px]',
+            hideDescriptionOnMobile && 'hidden lg:block',
             centered && 'mx-auto',
             dark ? 'text-brand-100/70' : 'text-ink-soft',
             centered ? 'max-w-[60ch]' : 'max-w-[56ch]',

@@ -213,7 +213,7 @@ export function Gallery() {
     <section
       id="clinica"
       aria-labelledby="landing-clinica-title"
-      className="landing-dark-section landing-on-dark relative scroll-mt-24 overflow-hidden py-16 text-white sm:py-20 lg:py-24"
+      className="landing-dark-section landing-on-dark relative scroll-mt-24 overflow-hidden py-14 text-white sm:py-20 lg:py-24"
     >
       <div className="landing-container relative">
         <div
@@ -232,13 +232,13 @@ export function Gallery() {
               </>
             }
           />
-          <p className="max-w-[44ch] text-[15px] leading-[1.72] text-brand-100/70 lg:justify-self-end lg:pb-1">
+          <p className="hidden max-w-[44ch] text-[15px] leading-[1.72] text-brand-100/70 lg:block lg:justify-self-end lg:pb-1">
             Recorre nuestros espacios y equipos: un centro de imágenes completo, quirófanos
             equipados y un equipo que se toma el tiempo de escucharte.
           </p>
         </div>
 
-        <div className="landing-reveal mt-10 sm:mt-12" data-reveal>
+        <div className="landing-reveal mt-7 sm:mt-12" data-reveal>
           <div
             ref={viewportRef}
             role="region"
@@ -274,14 +274,14 @@ export function Gallery() {
                     aria-hidden="true"
                   />
                   <figcaption className="pointer-events-none absolute inset-x-3 bottom-3 sm:inset-x-4 sm:bottom-4">
-                    <div className="landing-glass-chip-dark rounded-[20px] px-4 py-3.5">
+                    <div className="landing-glass-chip-dark rounded-[18px] px-3.5 py-3 sm:rounded-[20px] sm:px-4 sm:py-3.5">
                       <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-brand-200/85">
                         {item.meta}
                       </p>
-                      <p className="mt-1 font-display text-[20px] font-semibold leading-[1.08] tracking-[-0.03em] text-white sm:text-[22px]">
+                      <p className="mt-1 font-display text-[19px] font-semibold leading-[1.08] tracking-[-0.03em] text-white sm:text-[22px]">
                         {item.title}
                       </p>
-                      <p className="mt-1 text-[12.5px] leading-[1.45] text-brand-100/75">
+                      <p className="mt-1 text-[11.5px] leading-[1.45] text-brand-100/75 sm:text-[12.5px]">
                         {item.caption}
                       </p>
                     </div>
@@ -350,18 +350,18 @@ export function Gallery() {
 
         {/* Ficha técnica */}
         <div
-          className="landing-reveal mt-12 grid gap-x-8 gap-y-7 border-t border-white/10 pt-8 sm:mt-14 sm:grid-cols-2 lg:grid-cols-4"
+          className="landing-reveal mt-9 grid grid-cols-2 gap-x-5 gap-y-5 border-t border-white/10 pt-6 sm:mt-14 sm:gap-x-8 sm:gap-y-7 sm:pt-8 lg:grid-cols-4"
           data-reveal
         >
           {TECH_SPECS.map((spec) => (
             <div key={spec.label}>
-              <p className="font-display text-[30px] font-bold leading-none tracking-[-0.045em] text-white">
+              <p className="font-display text-[24px] font-bold leading-none tracking-[-0.045em] text-white sm:text-[30px]">
                 {spec.value}
               </p>
-              <p className="mt-3 text-[10.5px] font-bold uppercase tracking-[0.18em] text-coral-300">
+              <p className="mt-2 text-[9.5px] font-bold uppercase leading-[1.4] tracking-[0.14em] text-coral-300 sm:mt-3 sm:text-[10.5px] sm:tracking-[0.18em]">
                 {spec.label}
               </p>
-              <p className="mt-1.5 max-w-[30ch] text-[13px] leading-[1.55] text-brand-100/65">
+              <p className="mt-1.5 hidden max-w-[30ch] text-[13px] leading-[1.55] text-brand-100/65 lg:block">
                 {spec.detail}
               </p>
             </div>

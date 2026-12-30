@@ -125,7 +125,7 @@ export function Header() {
               href={CLINIC.centralHref}
               className="hidden items-center gap-2 whitespace-nowrap rounded-full px-3 py-2 text-[12.5px] font-semibold tracking-[-0.01em] text-ink transition-colors duration-200 hover:bg-white/70 xl:inline-flex"
             >
-              <span className="landing-pulse text-[#c00000]" aria-hidden="true" />
+              <PhoneCall className="h-3.5 w-3.5 text-[#c00000]" aria-hidden="true" />
               Emergencia 24 h
             </a>
             <Link
